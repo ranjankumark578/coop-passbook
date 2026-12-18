@@ -1,0 +1,20 @@
+name: coop_passbook
+description: Offline Cooperative Member m-Passbook
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  mobile_scanner: ^5.2.3
+  flutter_tts: ^4.0.2
+  shared_preferences: ^2.2.3
+  crypto: ^3.0.3
+
+flutter:
+  uses-material-design: true
